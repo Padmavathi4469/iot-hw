@@ -3,100 +3,239 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IoT Product Management</title>
+    <title>Padmavathi Padhi | Portfolio</title>
     <style>
+        * { box-sizing: border-box; }
         body {
             font-family: Arial, sans-serif;
             background-color: #f4f6f8;
+            color: #333;
             margin: 0;
-            padding: 20px;
+            padding: 0;
+            line-height: 1.6;
         }
         header {
             background-color: #0078d4;
             color: white;
-            padding: 15px 20px;
+            padding: 40px 20px;
             text-align: center;
         }
-        h2 {
-            color: #333;
-        }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 15px;
-        }
-        table, th, td {
-            border: 1px solid #ccc;
-        }
-        th, td {
-            padding: 12px;
-            text-align: center;
-        }
-        th {
-            background-color: #e2e6ea;
-        }
-        button {
-            padding: 6px 12px;
-            background-color: #28a745;
-            color: white;
-            border: none;
-            cursor: pointer;
-        }
-        button.off {
-            background-color: #dc3545;
-        }
-        footer {
+        header h1 { margin: 0 0 8px; font-size: 2.2rem; }
+        header p { margin: 4px 0; }
+        header a { color: white; margin: 0 8px; }
+        nav {
+            background-color: #005a9e;
             text-align: center;
             padding: 10px;
-            margin-top: 30px;
-            font-size: 14px;
+            position: sticky;
+            top: 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-size: 0.95rem;
+        }
+        nav a:hover { text-decoration: underline; }
+        main { max-width: 900px; margin: 0 auto; padding: 20px; }
+        section {
+            background: white;
+            border-radius: 8px;
+            padding: 20px 24px;
+            margin-bottom: 20px;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+            color: #0078d4;
+            border-bottom: 2px solid #e1e5ea;
+            padding-bottom: 6px;
+            margin-top: 0;
+        }
+        h3 { margin-bottom: 4px; color: #222; }
+        .meta { color: #666; font-size: 0.9rem; margin: 0 0 8px; }
+        ul { padding-left: 20px; margin-top: 6px; }
+        .skills { display: flex; flex-wrap: wrap; gap: 8px; }
+        .skills span {
+            background-color: #e6f1fb;
+            color: #005a9e;
+            padding: 5px 12px;
+            border-radius: 16px;
+            font-size: 0.9rem;
+        }
+        table { width: 100%; border-collapse: collapse; }
+        th, td {
+            text-align: left;
+            padding: 10px;
+            border-bottom: 1px solid #e1e5ea;
+            vertical-align: top;
+        }
+        th { background-color: #f4f6f8; }
+        footer {
+            text-align: center;
+            padding: 20px;
             color: #666;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.7rem; }
+            nav a { display: inline-block; margin: 4px 8px; }
+            section { padding: 16px; }
         }
     </style>
 </head>
 <body>
 
-    <header>
-        <h1>IoT Product Management Dashboard</h1>
-    </header>
+<header>
+    <h1>Padmavathi Padhi</h1>
+    <p>B.Tech CSE (Data Science) Graduate | Python | SQL | Data Analytics | AI/ML</p>
+    <p>Guntur, Andhra Pradesh, India</p>
+    <p>
+        <a href="mailto:padmavathipadhi1@gmail.com">Email</a> |
+        <a href="https://www.linkedin.com/in/padmavathi-padhi-731927378" target="_blank" rel="noopener">LinkedIn</a> |
+        <a href="https://github.com/Padmavathi4469" target="_blank" rel="noopener">GitHub</a>
+    </p>
+</header>
 
-    <main>
-        <h2>Connected Devices</h2>
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Motivated B.Tech graduate in Computer Science and Engineering (Data Science) with foundational
+            knowledge of Python, Java, SQL, data analytics and machine learning. Hands-on experience in academic
+            projects involving deep learning, data preprocessing, analytical problem-solving and AI-based
+            applications. Experienced in team leadership, project coordination and technical collaboration.
+        </p>
+        <p>
+            Completed virtual internships in AWS Data Engineering and Google Android Development, along with
+            certifications from NPTEL, Infosys Springboard and TCS iON. Seeking an entry-level opportunity to
+            apply technical knowledge, contribute to real-world projects and grow professionally in the IT industry.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Technical Skills</h2>
         <table>
-            <thead>
-                <tr>
-                    <th>Device ID</th>
-                    <th>Name</th>
-                    <th>Status</th>
-                    <th>Action</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>001</td>
-                    <td>Smart Thermostat</td>
-                    <td>Online</td>
-                    <td><button>Turn Off</button></td>
-                </tr>
-                <tr>
-                    <td>002</td>
-                    <td>Security Camera</td>
-                    <td>Offline</td>
-                    <td><button class="off">Turn On</button></td>
-                </tr>
-                <tr>
-                    <td>003</td>
-                    <td>Smart Plug</td>
-                    <td>Online</td>
-                    <td><button>Turn Off</button></td>
-                </tr>
-            </tbody>
+            <tr><th>Category</th><th>Skills</th></tr>
+            <tr><td>Programming Languages</td><td>Python, Java (Basic)</td></tr>
+            <tr><td>Database</td><td>SQL (Basic)</td></tr>
+            <tr><td>Data Analysis</td><td>Excel (Basic), Pandas, NumPy</td></tr>
+            <tr><td>Data Visualization</td><td>Matplotlib, Seaborn</td></tr>
+            <tr><td>Machine Learning &amp; AI</td><td>Scikit-learn, TensorFlow, Keras, Deep Learning Fundamentals</td></tr>
+            <tr><td>Cloud Computing</td><td>AWS Fundamentals</td></tr>
+            <tr><td>Web &amp; Mobile</td><td>HTML, CSS, Android Development Basics</td></tr>
+            <tr><td>Tools</td><td>Git, GitHub, Jupyter Notebook, VS Code</td></tr>
         </table>
-    </main>
+        <h3 style="margin-top:16px;">Professional Skills</h3>
+        <div class="skills">
+            <span>Analytical Thinking</span>
+            <span>Problem Solving</span>
+            <span>Team Leadership</span>
+            <span>Communication</span>
+            <span>Team Collaboration</span>
+        </div>
+    </section>
 
-    <footer>
-        &copy; 2025 Your Company Name. All rights reserved.
-    </footer>
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <h3>Resilient Smart Malware Detection Using Deep Learning</h3>
+        <p class="meta">Team Leader, 5-Member Team | Python, TensorFlow/Keras, Pandas, NumPy, Scikit-learn</p>
+        <ul>
+            <li>Led a 5-member team to build a deep learning malware classification system that distinguishes malicious from benign software.</li>
+            <li>Built an end-to-end machine learning pipeline covering data preprocessing, feature selection, model training and performance evaluation, improving detection accuracy while reducing computational complexity.</li>
+            <li>Allocated tasks and coordinated system integration across the team, delivering the project on schedule.</li>
+        </ul>
+
+        <h3 style="margin-top:20px;">AI-Based Semi-Automation Vehicle Safety System</h3>
+        <p class="meta">Team Leader | AI + IoT</p>
+        <ul>
+            <li>Directed the design and development of an AI- and IoT-based system that detects driver drowsiness to reduce accident risk.</li>
+            <li>Implemented real-time monitoring and alert mechanisms to warn drivers.</li>
+            <li>Earned 3rd Prize in a 36-hour hackathon organized by MakeSkilled.</li>
+        </ul>
+    </section>
+
+    <section id="experience">
+        <h2>Internship Experience</h2>
+
+        <h3>Google Android Virtual Internship</h3>
+        <p class="meta">March 2025</p>
+        <ul>
+            <li>Completed hands-on training in Android application development, covering app architecture, UI design and mobile application fundamentals.</li>
+        </ul>
+
+        <h3 style="margin-top:20px;">AWS Data Engineering Virtual Internship</h3>
+        <p class="meta">September 2024</p>
+        <ul>
+            <li>Practised designing cloud-based data architectures and building data processing workflows using core AWS services, including cloud storage solutions.</li>
+        </ul>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <table>
+            <tr><th>Qualification</th><th>Institution</th><th>Year</th><th>Score</th></tr>
+            <tr>
+                <td>B.Tech in CSE (Data Science)</td>
+                <td>Malineni Lakshmaiah Women's Engineering College, Guntur</td>
+                <td>May 2026</td>
+                <td>CGPA: 7.49</td>
+            </tr>
+            <tr>
+                <td>Intermediate (MPC)</td>
+                <td>Narayana Junior College - BIEAP, Guntur</td>
+                <td>2022</td>
+                <td>71.4%</td>
+            </tr>
+            <tr>
+                <td>Class X (CBSE)</td>
+                <td>Sri Venkateswara Bala Kuteer, Guntur</td>
+                <td>2020</td>
+                <td>70.2%</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="certifications">
+        <h2>Certifications</h2>
+        <ul>
+            <li>Elite + Silver NPTEL Certification, Programming in Java - IIT Kharagpur (Score: 81%)</li>
+            <li>Elite NPTEL Certification, Wireless Ad-hoc and Sensor Networks - IIT Kharagpur (Score: 63%)</li>
+            <li>NPTEL Certification, Cyber Security and Privacy - IIT Madras (Score: 57%)</li>
+            <li>NPTEL Certification, Cloud Computing - IIT Kharagpur (Score: 56%)</li>
+            <li>NPTEL Certification, Fundamentals of Generative AI &amp; Large Language Models: Theory &amp; Practice (Score: 55%)</li>
+            <li>Introduction to Artificial Intelligence - Infosys Springboard (2025)</li>
+            <li>TCS iON National Qualifier Test (NQT), Cognitive Skills: Score 77.04%</li>
+            <li>Pragati: Path to Future, Cohort 9 - Infosys Springboard</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>I'm open to entry-level opportunities and collaborations. Feel free to reach out!</p>
+        <ul>
+            <li>Email: <a href="mailto:padmavathipadhi1@gmail.com">padmavathipadhi1@gmail.com</a></li>
+            <li>LinkedIn: <a href="https://www.linkedin.com/in/padmavathi-padhi-731927378" target="_blank" rel="noopener">padmavathi-padhi-731927378</a></li>
+            <li>GitHub: <a href="https://github.com/Padmavathi4469" target="_blank" rel="noopener">Padmavathi4469</a></li>
+        </ul>
+    </section>
+
+</main>
+
+<footer>
+    &copy; 2026 Padmavathi Padhi. All rights reserved.
+</footer>
 
 </body>
 </html>
